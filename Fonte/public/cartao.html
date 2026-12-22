@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#18244c">
+  <title>Nosso Natal • Árvore de lembranças</title>
+  <link rel="stylesheet" href="style.css?v=wm12">
+<link rel="stylesheet" href="fotos.css?v=wm12">
+<link rel="stylesheet" href="intro2.css?v=wm12"><link rel="stylesheet" href="pine.css?v=wm12"><link rel="stylesheet" href="special.css?v=wm12"><link rel="stylesheet" href="universe.css?v=wm12"><link rel="stylesheet" href="trilha.css?v=wm12"><link rel="stylesheet" href="mobile.css?v=wm12"><meta name="referrer" content="strict-origin-when-cross-origin">
+</head>
+<body>
+  <main id="scene" data-wait aria-label="Nossa árvore de Natal">
+    <div id="sky" aria-hidden="true"><div class="day"></div><div class="night"></div></div>
+    <section id="cover" aria-label="Feliz Natal">
+      <div id="welcome">
+        <div class="star-area">
+          <button class="star" id="enter" aria-label="Abrir a árvore de Natal" title="Toque na estrela"><i></i><span></span></button>
+          <svg class="pointer" viewBox="0 0 100 95" fill="none" aria-hidden="true"><path d="M90 6 C99 62 51 75 9 78 M26 62 Q11 73 6 79 Q16 85 29 86" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="words">
+          <p id="greeting">Feliz Natal</p>
+          <h1><span id="to"></span>
+            <svg class="heart" viewBox="0 0 100 94" aria-hidden="true">
+              <path fill="#d44856" d="M50 91L10 50Q-3 35 5 18Q12 3 30 4Q43 5 50 17Q60 0 78 5Q96 9 97 30Q98 41 89 51Z"/>
+              <path fill="#ee7072" d="M4 23L16 8 29 5 41 9 49 18 24 20 16 42Z"/>
+              <path fill="#ed5659" d="M49 18L61 7 78 6 89 13 96 26 71 20 53 44Z"/>
+              <path fill="#c83649" d="M53 44L71 20 95 26 92 42 72 68 50 91 34 72Z"/>
+              <path fill="#b22038" d="M50 91L54 67 80 51 72 68Z"/>
+              <path fill="#f59685" opacity=".38" d="M24 20L49 18 32 52 16 42Z"/>
+            </svg><span id="from"></span>
+          </h1>
+          <p class="ordinal">nosso <strong id="count"></strong> juntos</p>
+          <p class="sign" id="signed"></p>
+        </div>
+      </div>
+    </section>
+    <section id="outside" inert aria-label="Árvore com dez enfeites com fotos, uma estrela e três presentes">
+      <header id="names"><h2 id="pair"></h2><p id="pending" aria-live="polite"></p></header>
+      <div id="fir">
+        <div class="ground"></div><div class="trunk"></div><div class="branches"></div><div class="lights"></div>
+        <button id="topper" class="star" aria-label="Abrir a carta de Natal" title="Ler a carta de Natal"><i></i><span></span></button>
+        <div id="baubles"></div><div id="presents"></div>
+      </div>
+      <button id="revisit" class="pill" hidden>Rever a mensagem de Natal</button>
+    </section>
+    <canvas id="flurries" aria-hidden="true"></canvas>
+    <button class="corner" id="sound" aria-label="Desligar a música" title="Desligar a música" aria-pressed="true" hidden>
+      <svg viewBox="0 0 24 24"><path d="M5 10a7 7 0 0 1 14 0v4l2 3H3l2-3zm5 10q2 2 4 0M12 3V1.5"/><path class="off" d="M2 2l20 20"/></svg>
+    </button>
+  </main>
+  <dialog id="overlay" aria-label="Surpresa de Natal">
+    <div id="scroll"><div id="content"></div></div>
+    <button id="close" aria-label="Fechar" class="circle"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+  </dialog>
+  <section id="gate" aria-live="polite"><img src="assets/estrela.webp" alt=""><p>Acendendo as luzinhas…</p></section>
+  <div id="toast" role="status" hidden></div>
+  <script src="music.js?v=wm12"></script>
+  <script src="pine.js?v=wm12"></script><script src="intro2.js?v=wm12"></script><script src="special.js?v=wm12"></script><script src="trilha.js?v=wm12"></script>
+  <script src="album.js?v=wm12"></script>
+  <script src="universe.js?v=wm12"></script><script src="app.js?v=wm12"></script>
+  
+</body>
+</html>

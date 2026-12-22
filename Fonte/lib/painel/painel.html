@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+ <base href="/">
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+ <title>Área administrativa • Nosso Natal</title><meta name="robots" content="noindex,nofollow">
+ <link href="admin.css?v=wm12" rel="stylesheet"><link href="fotos.css?v=wm12" rel="stylesheet">
+<link href="editorplus.css?v=wm12" rel="stylesheet"><link href="adminextra.css?v=wm12" rel="stylesheet"></head>
+<body>
+ <header class="toolbar">
+  <span class="brand"><img src="assets/estrela.webp" alt="">Nosso Natal</span>
+  <div class="mobileOnly"><button class="subtle" id="preview-toggle">Prévia</button></div>
+  <div class="tools"><span id="sync" role="status">Carregando…</span>
+   <a id="visit" target="_blank" rel="noopener noreferrer" class="subtle">Ver convite</a>
+   <button id="save" disabled class="primary">Salvar alterações</button>
+  </div>
+ </header>
+ <div class="workspace">
+  <aside>
+   <div class="sideIntro"><span class="overline">Área administrativa</span><b id="couple"></b></div>
+   <nav aria-label="Seções do painel"></nav>
+   <div class="sideEnd"><div id="tiny"></div><a target="_blank" rel="noopener noreferrer" class="subtle" id="visitSmall">Ver convite</a><button id="getFile">Baixar surpresa</button></div>
+  </aside>
+  <main>
+   <div id="editarea"><p>Preparando suas lembranças…</p></div>
+   <div class="bottomActions"><button id="downSmall" class="subtle">Baixar surpresa</button><button id="showSmall" class="primary">Ver prévia</button></div>
+  </main>
+  <section id="live" aria-label="Prévia da surpresa">
+    <div class="livebar"><span class="overline">Prévia ao vivo</span><button class="subtle" id="replay">Rever</button><button id="closeLive" class="subtle">Voltar à edição</button></div>
+    <div class="preview-box"><iframe title="Prévia da árvore no celular" id="demo" allow="autoplay"></iframe></div>
+    <div class="choices" aria-label="Tela da prévia"></div>
+  </section>
+ </div>
+ <div id="alert" role="status" hidden></div>
+ <dialog id="decision"><h2 id="askTitle"></h2><p id="askText"></p><div class="actions"><button id="cancel" class="subtle">Cancelar</button><button id="confirm" class="primary">Confirmar</button></div></dialog>
+ <dialog id="export"><h2>Sua surpresa está pronta</h2><p>O arquivo inclui as fotos, os presentes, a carta e as músicas. Sem arquivos de música, toca o instrumental da árvore. Envie como documento e peça para abrir no navegador.</p><p>Quem receber a cópia pode ver e salvar as fotos. Se editar a árvore depois, baixe a nova versão.</p><div class="actions"><button class="subtle">Fechar</button></div></dialog>
+ <script src="album.js?v=wm12"></script><script src="editorplus.js?v=wm12"></script><script src="adminextra.js?v=wm12"></script><script src="editor.js?v=wm12"></script>
+</body>
+</html>

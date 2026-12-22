@@ -1,0 +1,23 @@
+#fir.pine3d .branches,#fir.pine3d .lights{display:none}
+.pine-foliage,.pine-glow{display:block;position:absolute;pointer-events:none;width:100%;height:100%;inset:0;opacity:0;transform-origin:50% 86%}
+.pine-foliage{filter:drop-shadow(0 8px 7px #07162936)}
+.begun .pine-foliage{animation:grow 1.23s 1.03s cubic-bezier(.34,.9,.24,1.09) forwards}
+.begun .pine-glow{animation:fade 1s 1.93s ease forwards}
+#fir.pine3d .ground{height:11%;top:85%;background:radial-gradient(ellipse,#000e2da6,transparent 69%)}
+#fir.pine3d .orn{width:14.8%}
+#fir.pine3d .orn .ball{width:70%;transform-origin:50% -32%;box-shadow:0 0 0 .15cqw #fff8dc97,.6cqw 1.25cqw 1.35cqw #000c1bbf,0 0 2.6cqw #ffdb8666}
+#fir.pine3d .orn:before{content:"";position:absolute;top:-11%;width:1px;height:25%;background:linear-gradient(#be8b3280,#ffe4a3);pointer-events:none}
+#fir.pine3d .ball:before{width:26%;height:15%;left:37%;background:linear-gradient(95deg,#633919,#e2a947 18%,#fff5bb 30%,#ae651d 36%,#ffd877 60%,#b77621 79%,#ffed9b 90%,#664623)}
+#fir.pine3d .ball:after{background:radial-gradient(ellipse 10% 7% at 31% 16%,#fff,#ffedc833 53%,transparent 98%),radial-gradient(ellipse 29% 17% at 36% 19%,#fff9ef91,transparent),radial-gradient(circle at 71% 23%,#fff7cd 0 1%,transparent 3%),radial-gradient(circle at 79% 29%,#ffe58eba 0 1.3%,transparent 3.9%),radial-gradient(circle at 80% 74%,#fbe4b57d,transparent 14%),radial-gradient(ellipse at 39% 39%,transparent 35%,#1e0b392e 60%,#110b384d 65%,#ffe5b5a1 77%);box-shadow:inset .3cqw .3cqw .48cqw #fff9,inset -.15cqw -.44cqw .37cqw #ffa2}
+#fir.pine3d .orn.seen .ball:after{opacity:.54}
+#fir.pine3d .orn.seen .ball{box-shadow:.6cqw 1cqw 1.4cqw #000d1b96,0 0 .55cqw #fff6d2,0 0 2.4cqw .7cqw #ffc25a80}
+#fir.pine3d .orn.seen .frame{border-color:#ffdd91}
+#fir.pine3d .pearl{--coat:radial-gradient(circle at 31% 32%,#fffdeb,#f4d199 34%,#c98136 66%,#8a4918 75%,#ffeccb 89%)}
+#fir.pine3d .pink{--coat:radial-gradient(circle at 31% 32%,#ffe8de,#ef8392 38%,#b33960 70%,#ffdfa2 87%)}
+#fir.pine3d .blue{--coat:radial-gradient(circle at 31% 32%,#daf4ff,#7cbfe0 30%,#265a96 65%,#11295e 75%,#b8c8ff 86%)}
+#fir.pine3d .berry{--coat:radial-gradient(ellipse 89% 98% at 55% -37%,transparent 83%,#ffe5ba 84% 92%,transparent 94%),radial-gradient(ellipse 87% 84% at 52% -40%,transparent 82%,#ffeacd 83% 87%,transparent 89%),radial-gradient(circle at 31% 32%,#ff8496,#d92b42 38%,#87092e 63%,#530921 74%,#f6a380 86%)}
+#fir.pine3d .orn:focus-visible .ball{scale:1.12}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){#fir.pine3d .orn:hover .ball{animation:pine-sway 1.25s ease-out}}
+@keyframes pine-sway{0%,100%{rotate:0deg}25%{rotate:-14deg}52%{rotate:10deg}77%{rotate:-5deg}}
+@media(prefers-reduced-motion:reduce){#scene.begun #fir .pine-foliage,#scene.begun #fir .pine-glow,#scene.instantly #fir .pine-foliage,#scene.instantly #fir .pine-glow{animation:none;opacity:1}}
+#scene.instantly.begun #fir .pine-foliage,#scene.instantly.begun #fir .pine-glow{animation:none;opacity:1}

@@ -1,0 +1,18 @@
+.exWrap{container-type:inline-size}
+.exWrap .exCount{font:500 .86rem var(--ui,system-ui);color:var(--muted);padding-left:5px;white-space:nowrap}
+.exTools{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.exTools .subtle,.exWrap .inlineUpload{padding:11px 13px;font-size:.88rem;min-height:44px}
+.exTools .exRed{color:#972348;margin-left:auto;min-height:42px;padding:6px 0}
+.exDot{width:11px;height:11px;background:#c23c54;box-shadow:0 0 0 4px #c23c5420;border-radius:50%}
+.exAudio{width:100%;min-width:0;max-width:100%}
+.exPhoto{padding:15px;background:var(--bg);border-radius:12px;display:grid;gap:14px}
+.exPhoto img{width:100%;max-height:225px;object-fit:contain;border-radius:8px}
+.exWrap .exFormats{margin-top:19px}
+.exWrap #exLink{justify-self:start}
+.exWrap select{width:100%;max-width:100%}
+.exWrap input[type="date"]{max-width:100%}
+@container (max-width:390px){
+ .exTools .subtle,.exTools .inlineUpload{padding-inline:10px;flex:1}
+ .exTools .exRed{margin-left:0}
+ .exWrap #exNew{padding-inline:10px;font-size:.86rem}
+}

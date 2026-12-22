@@ -1,0 +1,9 @@
+#mailBox{font-size:15px;line-height:1.65;margin-top:18px;color:var(--muted)}
+#mailBox article{border-top:1px solid var(--line);padding:16px 0}
+#mailBox article small{display:block}
+#mailBox p{color:var(--ink);white-space:pre-wrap;overflow-wrap:anywhere}
+[data-test]{float:right}
+@media(min-width:776px){aside{padding:18px 11px 18px;gap:16px}nav{gap:2px}nav button{font-size:14px;padding:10px}nav button svg{width:18px}.sideEnd{gap:9px}}
+#editarea .exTools{flex-wrap:wrap}#rawURL{width:100%;margin-top:18px}
+@media(min-width:776px) and (max-height:860px){.sideIntro{display:none}}
+

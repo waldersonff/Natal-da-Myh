@@ -1,0 +1,87 @@
+/* Embalagens em perspectiva, com tampa, fitas e papel estampado. */
+.gf{
+  --gf-az:-21deg;
+  --gf-dark:#660e2a;--gf-paper:#b91137;--gf-light:#fa4d52;--gf-foil:#fff0b6c7;
+  --gf-fabric:linear-gradient(90deg,#ac6d2e,#eeb85e 10%,#fff5bf 34%,#ffdd8b 50%,#cc853e 90%,#ffdb7f);
+  --gf-print:radial-gradient(circle at 25% 25%,var(--gf-foil) 0 1.3cqw,transparent 1.42cqw),radial-gradient(circle at 75% 75%,var(--gf-foil) 0 1.3cqw,transparent 1.42cqw);
+  display:block;position:absolute;inset:0;pointer-events:none;
+  container-type:inline-size;perspective:430cqw;
+}
+.gf-1{
+  --gf-az:14deg;
+  --gf-dark:#203049;--gf-paper:#4184ab;--gf-light:#86d2da;--gf-foil:#e3fcff9c;
+  --gf-fabric:linear-gradient(90deg,#891237,#fb5872 12%,#ffaba1 24%,#e42c4c 53%,#a6123a 96%,#f1425a);
+  --gf-print:repeating-linear-gradient(135deg,transparent 0 4cqw,var(--gf-foil) 4cqw 4.6cqw,transparent 4.6cqw 8cqw);
+}
+.gf-2{
+  --gf-az:28deg;
+  --gf-dark:#78274a;--gf-paper:#db7a87;--gf-light:#ffc5b2;--gf-foil:#fffaedcf;
+  --gf-print:radial-gradient(ellipse 1cqw 3cqw at center,var(--gf-foil) 55%,transparent 75%),radial-gradient(ellipse 3cqw 1cqw at center,var(--gf-foil) 55%,transparent 75%);
+}
+.gf:before{
+  content:"";position:absolute;top:79%;height:26%;left:-14%;right:-14%;
+  background:radial-gradient(ellipse closest-side,#31122761,transparent);
+}
+.gf-model,.gf-body,.gf-cap{position:absolute;display:block;transform-style:preserve-3d}
+.gf-model{inset:0;transform:rotateX(-17deg) rotateY(var(--gf-az));transition:transform .55s cubic-bezier(.18,.82,.18,1.3)}
+.gf-body{top:34%;left:16%;width:68%;height:52%;--gf-depth:34cqw}
+.gf-cap{top:24%;left:14%;width:72%;height:14%;--gf-depth:36cqw}
+.gf-wall,.gf-top,.gf-floor{
+  position:absolute;display:block;inset:0;
+  background-image:var(--gf-print),linear-gradient(140deg,var(--gf-light) -15%,var(--gf-paper) 52%,var(--gf-dark) 130%);
+  background-size:12cqw 12cqw,100% 100%,100% 100%;
+  border-radius:1.3cqw;
+  box-shadow:inset .62cqw .72cqw .55cqw #fff6,inset -.7cqw -1cqw 1.1cqw #3b10142b;
+}
+.gf-1 .gf-wall,.gf-1 .gf-top{background-size:100% 100%}
+.gf-front{transform:translateZ(var(--gf-depth))}
+.gf-right{transform:rotateY(90deg) translateZ(var(--gf-depth));filter:brightness(.72)}
+.gf-back{transform:rotateY(180deg) translateZ(var(--gf-depth));filter:brightness(.6)}
+.gf-left{transform:rotateY(-90deg) translateZ(var(--gf-depth));filter:brightness(.83)}
+.gf-wall i,.gf-top:after,.gf-top:before{
+  content:"";position:absolute;top:0;bottom:0;left:40%;width:20%;
+  background:var(--gf-fabric);box-shadow:.7cqw 0 1cqw #40120a52;display:block;
+}
+.gf-top:before{transform:rotate(90deg)}
+.gf-body .gf-wall:after{
+  content:"";position:absolute;inset:0 0 73%;background:linear-gradient(#1f0916bf 32%,transparent);
+}
+.gf-floor{height:68cqw;top:18cqw;transform:rotateX(-90deg);background:var(--gf-dark)}
+.gf-top{height:72cqw;top:-36cqw;transform:rotateX(90deg)}
+.gf-cap .gf-bow{
+  width:74%;height:auto;position:absolute;left:13%;top:-32cqw;overflow:visible;
+  transform:translateZ(5cqw) rotateY(calc(-1 * var(--gf-az))) rotateZ(-4deg);
+  filter:drop-shadow(0 2cqw 1.1cqw #5e26154f);
+}
+.gf-tag{
+  position:absolute;left:62%;top:41%;transform:translateZ(35cqw) rotate(-16deg);
+  border-radius:2cqw;color:#bf153d;background:#fff6d6;box-shadow:1cqw 1.8cqw 2cqw #52173635;
+  width:13cqw;height:17cqw;display:grid;place-items:center;font:10cqw/1 Georgia,serif;
+}
+.gf-tag:before{content:"";width:1cqw;height:12cqw;position:absolute;top:-10cqw;background:#b1763e;border-radius:1cqw}
+.gf:not(.gf-1) .gf-tag{display:none}
+.box:hover .gf-model,.box:focus-visible .gf-model{transform:translateY(-7%) rotateX(-23deg) rotateY(calc(var(--gf-az) - 37deg))}
+.box:hover .gf-cap .gf-bow{transform:translateZ(5cqw) rotateY(calc(-1 * var(--gf-az))) rotateZ(-4deg)}
+.giftstage .openbox .gf-model{animation:gf-pivot .78s ease-out both}
+.giftstage .openbox .gf-cap{animation:gf-open 1.2s .45s cubic-bezier(.45,0,.3,1) both}
+.giftstage .openbox .gf-body .gf-wall:after{animation:gf-shade .38s .53s forwards}
+.giftstage .openbox .gf:after{
+  content:"";position:absolute;inset:-25% -20% -5%;
+  background:radial-gradient(ellipse closest-side,#fffcd9,#ffcc62b9 28%,transparent 80%);animation:gf-blaze 1s .54s both;
+}
+@keyframes gf-pivot{from{transform:rotateX(-20deg) rotateY(-88deg)}to{transform:rotateX(-19deg) rotateY(-10deg)}}
+@keyframes gf-open{
+  0%{transform:none}
+  12%{transform:translateY(1%) rotateZ(3deg)}
+  44%{transform:translate3d(-36cqw,-46cqw,4cqw) rotateZ(-27deg)}
+  88%{transform:translate3d(-99cqw,53cqw,12cqw) rotateY(21deg) rotateZ(-3deg)}
+  to{transform:translate3d(-99cqw,53cqw,12cqw) rotateY(15deg)}
+}
+@keyframes gf-shade{to{opacity:0}}
+@keyframes gf-blaze{0%,100%{opacity:0;transform:scale(.2)}44%{opacity:.97;transform:scale(1.35)}}
+.gf-fx{position:fixed;inset:0;pointer-events:none;width:100%;height:100%;z-index:50}
+
+@media(prefers-reduced-motion:reduce){
+  .gf,.gf *,.gf:after{animation:none!important;transition:none!important}
+  .gf:after{opacity:0}
+}

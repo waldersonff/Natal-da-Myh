@@ -1,0 +1,5 @@
+#scene.begun #sound {
+ color:#ffeed0;background:#0e1739ab;backdrop-filter:blur(10px);border:1px solid #ffdfa74d;
+ opacity:1;box-shadow:0 3px 14px #10193529
+}
+#scene.begun #sound[aria-pressed=true] {box-shadow:0 0 15px #ecb4644f;border-color:#fcd2899c}
