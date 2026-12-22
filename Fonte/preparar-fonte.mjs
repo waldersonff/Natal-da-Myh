@@ -27,7 +27,7 @@ function check(ok, message) {
 }
 
 function readSnapshot() {
-  const src = local('../Myrela/Surpresa-Myrela.html');
+  const src = local('../Myrela/index.html');
   check(existsSync(src), 'Extraia o ZIP completo, mantendo as pastas Myrela e Fonte lado a lado.');
   const html = readFileSync(src, 'utf8');
   const marker = '<script>window.NATAL=';

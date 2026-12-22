@@ -7,7 +7,7 @@ const base=fileURLToPath(new URL('../',import.meta.url));
 const read=(p)=>readFileSync(resolve(base,p),'utf8');
 const panelFile=p=>read('lib/painel/'+p);
 const dataURI=(p,type)=>'data:'+type+';base64,'+readFileSync(resolve(base,'public/assets/'+p)).toString('base64');
-const original=read('../Myrela/Surpresa-Myrela.html');
+const original=read('../Myrela/index.html');
 const start='<script>window.NATAL=';
 const left=original.indexOf(start)+start.length;
 const right=original.indexOf(';</script>',left);
